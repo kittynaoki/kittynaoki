@@ -6,6 +6,7 @@
       <p align="center"> 
             <p align="center"> 
 ![Alt Tag](https://64.media.tumblr.com/b62534f080b982077728d18f50a97798/61f8527a49c0c400-e3/s540x810/f9c0c7355b2b80f80762bf54b9ba4848c233857d.pnj)
+
 ㅤㅤㅤ꒰ㅤvelinㅤorㅤkura ౨ৎㅤ꒱
 ㅤㅤㅤhe/she  enfp  ✚  fifteen
 ㅤㅤㅤ𐔌ྀ ‧ 𐙚ྀㅤiㅤloveㅤryuㅤ♡
