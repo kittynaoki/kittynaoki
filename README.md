@@ -1,5 +1,5 @@
 ![Alt Tag](https://64.media.tumblr.com/acfbc15653d800975df50cc4d0c6da1a/61f8527a49c0c400-e2/s2048x3072/63a6478b4cf4af19d97cacd9428a3d3e061a13d5.pnj)
-
+![Alt Tag](https://64.media.tumblr.com/25869609f04aa56567347624e0542968/61f8527a49c0c400-c9/s1280x1920/bba46ac1df93fea96055505c31ed613e569d8e5a.pnj)
 
 <!--
 **kittynaoki/kittynaoki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
